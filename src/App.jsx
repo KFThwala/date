@@ -20,7 +20,7 @@ export default function App() {
 						<div className="mb-5 text-6xl">🍦</div>
 
 						<p className="mb-3 text-sm font-bold uppercase tracking-widest text-pink-500">
-							A very important question
+							A very important question - deployment test
 						</p>
 
 						<h1 className="text-3xl font-black leading-tight text-gray-800">
